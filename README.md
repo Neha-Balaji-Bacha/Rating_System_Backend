@@ -2,10 +2,9 @@
 
 This is the Node.js/Express backend server that securely powers the Pet Panchayat Rating System platform. It handles all authentication, business logic, and database operations.
 
-## Live Deployment Links
+## Live Deployment
 
-* **Frontend Application:** [https://rating-system-frontend-delta.vercel.app](https://rating-system-frontend-delta.vercel.app)
-* **Backend API URL:** [https://rating-system-backend-jblk.onrender.com/api](https://rating-system-backend-jblk.onrender.com/api)
+* **Live Application URL:** [https://rating-system-frontend-delta.vercel.app](https://rating-system-frontend-delta.vercel.app)
 
 ## System Overview
 
