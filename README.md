@@ -6,12 +6,12 @@ This is the Node.js/Express backend server that securely powers the Pet Panchaya
 
 * **Live Application URL:** [https://rating-system-frontend-delta.vercel.app](https://rating-system-frontend-delta.vercel.app)
 
-## System Overview
+## Infrastructure & Deployment Overview
 
 <div align="center">
-  <img src="./assets/screenshot1.png" width="45%" alt="Dashboard Overview" />
+  <img src="./assets/render_dashboard.png" width="45%" alt="Render Deployment" />
   &nbsp;
-  <img src="./assets/screenshot2.png" width="45%" alt="Data Management" />
+  <img src="./assets/aiven_dashboard.png" width="45%" alt="Aiven Database" />
 </div>
 
 ## Technologies Used
